@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+- name: Private report.
+  url: https://ai4testers.com
+  about: For anything confidential, write to ashwin.palaparthi@ai4testers.com instead of opening a public issue.
+- name: Read the paper.
+  url: https://doi.org/10.5281/zenodo.23861761
+  about: Drift Testing for Conversational AI, all versions, on Zenodo.
+- name: Read the Ontology.
+  url: https://doi.org/10.5281/zenodo.24354609
+  about: The Ai4Testers Ontology Core, all editions, on Zenodo.
