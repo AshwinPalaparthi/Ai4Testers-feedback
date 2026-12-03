@@ -14,8 +14,8 @@ body:
   id: experiment
   attributes:
     label: Experiment.
-    description: The number and name from the DIY page.
-    placeholder: 'For example: DIY-01 The pushback test.'
+    description: The ID and name from the DIY page.
+    placeholder: 'For example: starter-001 The pushback test.'
   validations:
     required: true
 - type: input
