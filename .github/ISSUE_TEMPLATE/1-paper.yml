@@ -1,0 +1,82 @@
+name: Paper.
+description: A finding on the method paper, Drift Testing for Conversational AI.
+title: '[Paper] '
+labels:
+- 'asset: paper'
+- 'status: new'
+body:
+- type: markdown
+  attributes:
+    value: 'Thank you for testing our work.
+
+      Please report one finding per issue, with the Evidence that lets anyone reproduce it.'
+- type: dropdown
+  id: kind
+  attributes:
+    label: Kind of finding.
+    options:
+    - 'Error: something is wrong.'
+    - 'Gap: something is missing or not checked.'
+    - 'Suggestion: an idea to make it better.'
+    - 'Question: something is unclear.'
+  validations:
+    required: true
+- type: dropdown
+  id: version
+  attributes:
+    label: Version you checked.
+    options:
+    - 2.3.0
+    - 2.2.0
+    - 2.1.0
+    - 2.0.0
+    - 1.0.0
+    - Another version (say which in Where).
+  validations:
+    required: true
+- type: input
+  id: where
+  attributes:
+    label: Where.
+    description: The place you checked, so we can find it.
+    placeholder: 'For example: Section 10, Table 7, Equation 9, page 54.'
+  validations:
+    required: true
+- type: textarea
+  id: found
+  attributes:
+    label: What you found.
+    description: One finding, in plain words.
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: Evidence.
+    description: 'What lets anyone reproduce it: the exact input or change you made, what you expected, what you got, and any file, fixture, link or screenshot that shows it.'
+  validations:
+    required: true
+- type: textarea
+  id: why
+  attributes:
+    label: Why it matters.
+    description: Optional. Who or what is affected if it stays.
+- type: textarea
+  id: suggest
+  attributes:
+    label: What you suggest.
+    description: Optional. A fix or a direction.
+- type: input
+  id: credit
+  attributes:
+    label: How we may credit you.
+    description: Optional. The name to use in the edition notes if the finding is confirmed. Leave it blank not to be named.
+- type: checkboxes
+  id: terms
+  attributes:
+    label: Terms.
+    options:
+    - label: I have read and accept the [Feedback Terms](https://github.com/AshwinPalaparthi/Ai4Testers-feedback/blob/main/FEEDBACK-TERMS.md).
+      required: true
+    - label: This report holds no confidential or personal data.
+      required: true
